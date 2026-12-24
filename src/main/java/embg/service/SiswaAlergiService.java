@@ -6,7 +6,6 @@ package embg.service;
 
 import embg.model.SiswaAlergi;
 import embg.interfaces.SiswaAlergiRepositoryInterface;
-import embg.repository.SiswaAlergiRepository;
 import java.util.List;
 /**
  *
