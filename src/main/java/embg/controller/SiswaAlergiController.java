@@ -5,6 +5,7 @@
 package embg.controller;
 
 import embg.model.SiswaAlergi;
+import embg.repository.ApiSiswaAlergiRepository;
 import embg.service.SiswaAlergiService;
 import java.util.List;
 import java.util.Optional;
@@ -19,7 +20,6 @@ import javafx.scene.control.ButtonType;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
-import embg.repository.SiswaAlergiRepository;
 
 /**
  *
@@ -31,8 +31,7 @@ public class SiswaAlergiController {
     private static final int SEKOLAH_ID = 1;
     
     public SiswaAlergiController(){
-        this.service = new SiswaAlergiService(new  SiswaAlergiRepository());
-    }
+    this.service = new SiswaAlergiService(new ApiSiswaAlergiRepository());    }
  
     @FXML private TextField inputNama;
     @FXML private TextField inputAlergi;
