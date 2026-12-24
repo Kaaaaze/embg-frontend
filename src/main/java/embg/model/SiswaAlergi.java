@@ -14,6 +14,9 @@ public class SiswaAlergi {
     private String namaSiswa;
     private String jenisAlergi;
 
+    public SiswaAlergi () { 
+    }
+    
     public SiswaAlergi(int id, int sekolahId, String namaSiswa, String jenisAlergi) {
         this.id = id;
         this.sekolahId = sekolahId;
